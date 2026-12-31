@@ -1,0 +1,139 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WORLDONE GLOBAL</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#080808;color:white;font-family:Arial,sans-serif}
+header{text-align:center;padding:25px;border-bottom:1px solid #d4a638}
+.logo{font-size:28px;font-weight:bold;color:#ffdc75}
+.hero{text-align:center;padding:35px 15px;background:radial-gradient(circle,#39290b,#080808 70%)}
+.globe{font-size:100px;margin:15px}
+h1,h2,h3{color:#ffdc75}
+p{line-height:1.8;color:#ddd}
+button{background:linear-gradient(90deg,#a9791c,#ffdc75);border:0;border-radius:10px;padding:12px;margin:5px;font-weight:bold;cursor:pointer}
+nav{display:flex;justify-content:center;flex-wrap:wrap;background:#151515;padding:10px;position:sticky;top:0}
+nav button{background:#211b0d;color:#ffdc75}
+section{display:none;padding:18px;max-width:850px;margin:auto}
+section.active{display:block}
+.card{border:1px solid #8b6821;background:#141414;border-radius:14px;padding:16px;margin:12px 0}
+input,select{width:100%;padding:12px;margin:8px 0;background:#111;color:white;border:1px solid #bd912e;border-radius:8px}
+.small{font-size:12px;color:#aaa}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">♛ WORLDONE GLOBAL</div>
+<div>THE DIGITAL WORLD</div>
+</header>
+<nav>
+<button onclick="showPage('home')">الرئيسية</button>
+<button onclick="showPage('map')">الخريطة</button>
+<button onclick="showPage('account')">حسابي</button>
+<button onclick="showPage('business')">الشركات</button>
+<button onclick="showPage('rewards')">المكافآت</button>
+<button onclick="showPage('rules')">القوانين</button>
+</nav>
+<section id="home" class="active">
+<div class="hero">
+<div class="globe">🌍</div>
+<h1>عالم رقمي بلا حدود</h1>
+<p>امتلك أرضك الرقمية، أنشئ شركتك، وشارك في بناء عالم جديد.</p>
+<button onclick="showPage('map')">اكتشف العالم</button>
+</div>
+<div class="card">
+<h2>WORLDONE GLOBAL</h2>
+<p>منصة عالمية تجمع الأراضي الرقمية والتجارة والشركات والعالم الافتراضي.</p>
+</div>
+<div class="card">
+<h3>فترة بيع الأراضي</h3>
+<p>البداية: 01/01/2027</p>
+<p>النهاية: 01/01/2029</p>
+<p>تسحب الأراضي غير المباعة بعد انتهاء المدة، وتبقى الأراضي المباعة مسجلة لأصحابها.</p>
+</div>
+</section>
+<section id="map">
+<h2>الخريطة الرقمية</h2>
+<div class="card">
+<p>اختر الدولة:</p>
+<select>
+<option>اختر الدولة</option>
+<option>الجزائر</option>
+<option>فرنسا</option>
+<option>إيطاليا</option>
+<option>الإمارات</option>
+<option>الولايات المتحدة</option>
+</select>
+<p>في النسخة الكاملة يستطيع المستخدم رسم حدود أرضه واختيار مساحتها.</p>
+</div>
+<div class="card">
+<h3>ألوان الخريطة</h3>
+<p>🟡 الأراضي المتاحة للبيع.</p>
+<p>⚫ الطرق غير قابلة للبيع.</p>
+<p>🔴 المناطق المحمية ممنوعة.</p>
+<p>🟢 الحدائق والساحات للجميع.</p>
+<p>🔵 البحر للجميع، والمشاريع فوقه تحتاج موافقة.</p>
+</div>
+</section>
+<section id="account">
+<h2>حسابي</h2>
+<div class="card">
+<input placeholder="اسم المستخدم">
+<input type="email" placeholder="البريد الإلكتروني">
+<button onclick="alert('التسجيل الحقيقي سيضاف لاحقاً')">إنشاء حساب تجريبي</button>
+<p class="small">التسجيل غير مفعّل حالياً. لا تدخل بيانات شخصية حقيقية.</p>
+</div>
+</section>
+<section id="business">
+<h2>WORLDONE BUSINESS</h2>
+<div class="card">
+<h3>أنشئ شركتك داخل المنصة</h3>
+<p>المقاولات والبناء، التصميم، التجارة، السياحة، الإعلانات والخدمات الأخرى.</p>
+<button onclick="alert('تسجيل الشركات سيضاف لاحقاً')">تسجيل شركة تجريبية</button>
+</div>
+</section>
+<section id="rewards">
+<h2>المكافآت</h2>
+<div class="card">
+<h3>FOUNDERS 500</h3>
+<p>أول 500 مستخدم مؤهل يحصل كل واحد منهم على 100 متر مربع مجاناً.</p>
+</div>
+<div class="card">
+<h3>MILESTONE REWARDS</h3>
+<p>المستخدم رقم 100,000: جزيرة رقمية.</p>
+<p>المستخدم رقم 1,000,000: شاطئ رقمي.</p>
+<p>المستخدم رقم 1,000,000,000: دولة افتراضية.</p>
+</div>
+<div class="card">
+<h3>WORLDONE AMBASSADORS</h3>
+<p>مكافأة أرض رقمية يختارها مالكو المنصة لمن يثبت ترويجه لها بفيديو على TikTok.</p>
+</div>
+</section>
+<section id="rules">
+<h2>قواعد المنصة</h2>
+<div class="card">
+<p>1. الملكية رقمية داخل المنصة وليست ملكية أرض حقيقية.</p>
+<p>2. الطرق والحدائق والمناطق المحمية لا تباع.</p>
+<p>3. البحر متاح للجميع، والمشاريع فوقه تحتاج موافقة.</p>
+<p>4. لا تباع القطعة نفسها مرتين.</p>
+<p>5. يمكن للمستخدمين تكوين مجموعات شراء للحصول على تخفيضات.</p>
+<p>6. يجب حماية أموال العملاء وتوفير آليات الاسترداد والتعويض وفق شروط معلنة.</p>
+<p>7. تبقى الأراضي المباعة لأصحابها بعد انتهاء فترة البيع.</p>
+</div>
+</section>
+<footer style="text-align:center;padding:20px;color:#aaa">
+WORLDONE GLOBAL © THE DIGITAL WORLD
+<p class="small">نسخة تجريبية — لا يوجد دفع أو تسجيل أو ملكية حقيقية حالياً.</p>
+</footer>
+<script>
+function showPage(id){
+document.querySelectorAll('section').forEach(s=>s.classList.remove('active'));
+document.getElementById(id).classList.add('active');
+window.scrollTo(0,0);
+}
+</script>
+</body>
+</html>
